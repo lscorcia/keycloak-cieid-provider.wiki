@@ -20,4 +20,27 @@ Keycloak will automatically load the module in a couple of seconds. To verify th
 active, open the Keycloak admin console and access the `Identity Providers` section. Choose the `Add provider`
 dropdown and you will find the `CIE ID` entry.
 
+## Upgrading from previous versions
+
+Upgrades are usually seamless, just repeat the deployment command.
+Sometimes Keycloak caches don't get flushed when a new deployment occurs; in that case you will need to edit the file `{$KEYCLOAK_PATH}/standalone/configuration/standalone.xml`, find the following section
+```
+<theme>
+  <staticMaxAge>2592000</staticMaxAge>
+  <cacheThemes>true</cacheThemes>
+  <cacheTemplates>true</cacheTemplates>
+  <dir>${jboss.home.dir}/themes</dir>
+</theme>
+```
+and change it to:
+```
+<theme>
+  <staticMaxAge>-1</staticMaxAge>
+  <cacheThemes>false</cacheThemes>
+  <cacheTemplates>false</cacheTemplates>
+  <dir>${jboss.home.dir}/themes</dir>
+</theme>
+```
+Then restart Keycloak and it will reload the resources from the packages. Make sure you also clear your browser caches or use incognito mode when verifying the correct deployment. After the first reload you can turn back on the caches and restart Keycloak again.
+
 Once the module is ready, you can proceed to [[define the CIE ID IdP|Defining-the-CIE-ID-IdP]].
