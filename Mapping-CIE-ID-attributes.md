@@ -1,4 +1,4 @@
-This task is much easier for CIE ID than it is for its SPID counterpart, because we only have to deal with a single IdP and because the attribute set is much more restricted.
+This task is much easier for CIE ID than it is for its SPID counterpart, because we only have to deal with a single IdP and also because the attribute set is much more restricted.
 
 The idea is that we have to tell Keycloak how to store the CIE ID attributes in its local user representation.
 There is no one-size-fits-all way to do that, but I'll share the way I do it. Feel free to change this
@@ -30,9 +30,9 @@ Keycloak attributes. Use the following table as a reference for the two required
 All of the other CIE ID attributes are optional and follow the same convention. I'll leave the 
 mapping table here for sake of consistency:
 
-| Name            | Mapper Type             | Attribute Name   | User Attribute Name   |
-|-----------------|-------------------------|------------------|-----------------------|
-| Tax Id          | SPID Attribute Importer | fiscalNumber     | spid-fiscalNumber     |
-| Date of Birth   | SPID Attribute Importer | dateOfBirth      | spid-dateOfBirth      |
+| Name          | Mapper Type               | Attribute Name | User Attribute Name |
+|---------------|---------------------------|----------------|---------------------|
+| Tax Id        | CIE ID Attribute Importer | fiscalNumber   | spid-fiscalNumber   |
+| Date of Birth | CIE ID Attribute Importer | dateOfBirth    | spid-dateOfBirth    |
 
 Once mappings have been created for all of the desidered attributes, we have to [[generate the SP metadata document|Generating-SP-metadata]] to start the onboarding process with the CIE ID federation.
