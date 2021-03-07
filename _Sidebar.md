@@ -1,6 +1,6 @@
 0. [[Home|Home]]
 1. [[Installing the CIE ID provider|Installing-the-CIE-ID-provider]]
-2. [[Defining CIE ID IdP|Defining-CIE-ID-IdP]]
+2. [[Defining the CIE ID IdP|Defining-the-CIE-ID-IdP]]
 3. [[Generating SP metadata|Generating-SP-metadata]]
 4. [[Mapping CIE ID attributes|Mapping-CIE-ID-attributes]]
 5. [[Configuring the Authentication Flow|Configuring-the-Authentication-Flow]]
