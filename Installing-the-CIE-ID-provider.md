@@ -11,7 +11,7 @@ with the right permissions. Keycloak will take care of loading the module, no re
 I suggest using the install command in order to copy the archive with the correct user and group permissions:
 
 ```
-sudo install -C -o keycloak -g keycloak target/spid-provider.jar /opt/keycloak/standalone/deployments/
+sudo install -C -o keycloak -g keycloak target/cieid-provider.jar /opt/keycloak/standalone/deployments/
 ```
 
 Make sure the paths and user/group names are correct for your system.
