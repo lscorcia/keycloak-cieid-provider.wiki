@@ -44,4 +44,4 @@ Here you can specify which SPID Level you want to request to the IdP:
 
     _TIP: Remember to click the `+` symbol after adding an element, otherwise it won't be saved!_
 
-Now we are ready to [[compile our Service Provider metadata|Generating-SP-metadata]].
+Now we are ready to [[define the attribute mappings|Mapping-CIE-ID-attributes]].
