@@ -21,7 +21,6 @@ active, open the Keycloak admin console and access the `Identity Providers` sect
 dropdown and you will find the `CIE ID` entry.
 
 ## Upgrading from previous versions
-
 Upgrades are usually seamless, just repeat the deployment command.
 Sometimes Keycloak caches don't get flushed when a new deployment occurs; in that case you will need to edit the file `{$KEYCLOAK_PATH}/standalone/configuration/standalone.xml`, find the following section
 ```
