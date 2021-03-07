@@ -28,6 +28,8 @@ from one of the links mentioned above. Click on the `Import` button;
   * **SAML Signature Key Name**: set to `None`;
   * **Attribute Consuming Service Index**: set to `1`. This corresponds to the index of the Attribute Consuming Service defined in your SP metadata - if you have more than one, you can change it to the value you need.
 
+_TIP: While the Service Provider Entity ID has to be an URI, there is no need for it to be a real, working internet address. It is just an identifier for your organization Service Provider. Make sure to choose it wisely, as it can't be changed once it has been shared with the federation._
+
 The next attributes are used to automatically populate the SAML SP metadata document. If you plan on handcrafting your metadata document there is no need to fill them, but I strongly suggest to set them in order to have an automatically-built guideline for your customization.
 
   * **Attribute Consuming Service Names**: Comma separated list of localized service names. Each string should be entered in the format `<locale>|<text>`, i.e. `en|Online services,it|Servizi online`;
