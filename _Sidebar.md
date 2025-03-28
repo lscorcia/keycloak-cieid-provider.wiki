@@ -3,7 +3,4 @@
 2. [[Defining the CIE ID IdP|Defining-the-CIE-ID-IdP]]
 3. [[Mapping CIE ID attributes|Mapping-CIE-ID-attributes]]
 4. [[Generating SP metadata|Generating-SP-metadata]]
-5. [[Configuring the Authentication Flow|Configuring-the-Authentication-Flow]]
-6. [[Triggering CIE ID authentication|Triggering-CIE-ID-authentication]]
-7. [[Open issues and limitations|Open-issues-and-limitations]]
-8. [[Manual build instructions|Build-instructions]]
+5. [[Compliance test results|Compliance-test-results]]
